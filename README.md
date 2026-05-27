@@ -24,7 +24,7 @@ A solução usa o **Google Sheets como banco de dados**, o **Google Apps Script 
 - Alertas automáticos para ativos sem usuário
 
 ### Gestão de ativos
-- **6 categorias**: Impressoras A4, Impressoras Térmicas, Celulares, Notebooks, Desktops, PPI/SIP
+- **6 categorias**: Impressoras A4, Impressoras Térmicas, Celulares, Notebooks, Desktops, Terminais de Produção 
 - Cadastro completo com campos específicos por tipo de equipamento
 - Campos: ID, marca, modelo, número de série, IP, hostname, departamento, usuário, status, posse (locado/próprio), localização, foto e observações
 - Filtros dinâmicos por status, posse e texto livre
